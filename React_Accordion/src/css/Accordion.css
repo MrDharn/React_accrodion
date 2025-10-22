@@ -1,0 +1,81 @@
+/* Wrapper */
+.wrapper {
+  width: 90%;
+  max-width: 700px;
+  margin: 50px auto;
+  font-family: "Poppins", sans-serif;
+  color: #222;
+}
+.wrapper .header{
+    text-align: center;
+    background-color: darkblue;
+}
+/* Accordion container */
+.accordion {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Each item */
+.item {
+  border-bottom: 1px solid #eee;
+  transition: all 0.3s ease;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+/* Question title */
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #f9f9f9;
+  transition: background 0.3s ease;
+}
+
+.title:hover {
+  background-color: #e9e9e9;
+}
+
+/* The "+" or "-" icon */
+.title span {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #888;
+  transition: transform 0.3s ease;
+}
+
+.item.open .title span {
+  transform: rotate(45deg);
+  color: #007bff;
+}
+
+/* Answer area */
+.accordion-answer {
+  max-height: 0;
+  overflow: hidden;
+  background-color: #fff;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  padding: 0 20px;
+}
+
+.accordion-answer p {
+  margin: 0;
+  padding: 15px 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* When open */
+.item.open .accordion-answer {
+  max-height: 200px; /* Adjust based on your content */
+  padding: 15px 20px;
+}
